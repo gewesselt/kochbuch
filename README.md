@@ -1,6 +1,6 @@
-# Kochbuch
+# Topf & Tüte
 
-Rezepte Schritt für Schritt, mit Bildern und Timern. Für den eigenen Gebrauch.
+Rezepte Schritt für Schritt, mit Bildern und Timern, dazu eine gemeinsame Einkaufsliste. Für den eigenen Gebrauch.
 
 **[Kochbuch.apk herunterladen](https://github.com/gewesselt/kochbuch/releases/latest/download/Kochbuch.apk)** (Android 11 oder neuer)
 
